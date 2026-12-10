@@ -105,9 +105,10 @@ body.light .icon-moon{display:block}body.light .icon-sun{display:none}
 
 /* every section is a little window */
 .section{background:var(--paper);border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);margin:0 0 30px;padding:0 0 20px}
-.section-label{font:12px/1 'Silkscreen',ui-monospace,monospace;letter-spacing:.04em;text-transform:lowercase;background:var(--ink);color:var(--paper);padding:7px 10px;margin:0 0 18px}
-.section-label::before{content:"\273F  "}
-.section-label::after{content:"_ \25A1 \00D7";float:right;letter-spacing:.35em}
+.section-label{display:flex;align-items:center;gap:.6em;font:12px/1 'Silkscreen',ui-monospace,monospace;letter-spacing:.04em;text-transform:lowercase;background:var(--ink);color:var(--paper);padding:7px 10px;margin:0 0 18px}
+.section-label::before{content:"\273F";flex:none}
+/* minimise, maximise, close: one drawn pixel strip, so all three are the same size and sit on one line */
+.section-label::after{content:"";flex:none;margin-left:auto;width:46px;height:10px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 23 5' shape-rendering='crispEdges'%3E%3Cpath fill-rule='evenodd' d='M0 4h5v1h-5z M9 0h5v5h-5z M10 1v3h3v-3z M18 0h1v1h-1zM22 0h1v1h-1zM19 1h1v1h-1zM21 1h1v1h-1zM20 2h1v1h-1zM19 3h1v1h-1zM21 3h1v1h-1zM18 4h1v1h-1zM22 4h1v1h-1z'/%3E%3C/svg%3E") center/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 23 5' shape-rendering='crispEdges'%3E%3Cpath fill-rule='evenodd' d='M0 4h5v1h-5z M9 0h5v5h-5z M10 1v3h3v-3z M18 0h1v1h-1zM22 0h1v1h-1zM19 1h1v1h-1zM21 1h1v1h-1zM20 2h1v1h-1zM19 3h1v1h-1zM21 3h1v1h-1zM18 4h1v1h-1zM22 4h1v1h-1z'/%3E%3C/svg%3E") center/100% 100% no-repeat}
 .section>*:not(.section-label){margin-left:22px;margin-right:22px}
 .summary-text{margin-top:0;margin-bottom:0}
 .summary-text strong{font-weight:700;text-decoration:underline 3px var(--magenta);text-underline-offset:4px;text-decoration-skip-ink:none}
