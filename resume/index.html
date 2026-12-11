@@ -231,8 +231,6 @@ body.light{--glow:#f2b400}
 .sk .pin{fill:var(--soft)}
 .sk .pin-new{fill:var(--magenta);opacity:0;transition:opacity .3s}
 .sk .ripple{fill:none;stroke:var(--magenta);stroke-width:2;opacity:0}
-#yut[data-step="3"] .pin-new{opacity:1}
-#yut[data-step="3"] .ripple{animation:skRipple 1.6s ease-out infinite}
 @keyframes skRipple{from{r:6;opacity:.9}to{r:28;opacity:0}}
 
 /* 02 contact flow designer */
@@ -404,7 +402,7 @@ body.light{--glow:#f2b400}
   <nav class="contact-links" aria-label="Contact">
     <a href="https://linkedin.com/in/alexia-monize" class="contact-link" target="_blank" rel="noopener">linkedin.com/in/alexia-monize</a>
     <a href="https://arminnovationsolutions.com" class="contact-link" target="_blank" rel="noopener">arminnovationsolutions.com</a>
-    <a href="../projects/" class="contact-link">Projects</a>
+    <a href="#projects" class="contact-link">Projects</a>
   </nav>
 </header>
 <section class="section" aria-labelledby="lbl-about">
@@ -535,62 +533,8 @@ body.light{--glow:#f2b400}
 <section class="section" aria-labelledby="lbl-proj" id="projects">
   <div class="section-label" id="lbl-proj" data-i18n="sec_projects">Selected Projects</div>
 
-  <article class="proj" id="yut" data-sk="steps" data-step="0" data-ms="2600" aria-labelledby="yut-title">
-    <div class="proj-row"><span class="proj-kicker">01 / civic data + journalism</span><span class="proj-when">2025 &ndash; present</span></div>
-    <h3 class="proj-title" id="yut-title">Youth Uprisings Terminal</h3>
-    <p class="proj-desc">An independent, source-verified record of youth-, student- and Gen&nbsp;Z-led uprisings. It follows <strong>21 movements active between 2024 and 2026</strong> on a world map, with chronologies, country tables, short explainers and an archive reaching back to 1900. Every figure is an attributed range from a named source, and a claim engine I built decides how sure we are of each one.</p>
-    <p class="proj-proof">&#10047; 235 automated tests on the claim engine &middot; SHA-256 hash-chained audit ledger &middot; AES-256-GCM at rest</p>
-    <p class="proj-stack"><span>JavaScript</span><span>Python</span><span>Node.js</span><span>Monte Carlo</span><span>Omeka + Neatline</span><span>ArcGIS</span></p>
-    <p class="proj-links"><a class="contact-link" href="../projects/">Read more and request access &#8599;</a></p>
-    <div class="sk" role="group" aria-label="YUT sketch">
-      <div class="sk-bar"><span>&#9829; YUT</span><span>sample data</span></div>
-      <div class="sk-body">
-<div class="sk-stage">
-  <figure class="sk-globe">
-    <svg viewBox="0 0 240 240" role="img" aria-label="Sketch of the tracker's globe with movements as pins">
-      <circle class="g-rim" cx="120" cy="120" r="104"/>
-      <ellipse class="g-line" cx="120" cy="120" rx="34" ry="104"/><ellipse class="g-line" cx="120" cy="120" rx="72" ry="104"/>
-      <line class="g-line" x1="120" y1="16" x2="120" y2="224"/><line class="g-line" x1="16" y1="120" x2="224" y2="120"/>
-      <ellipse class="g-line" cx="120" cy="72" rx="92" ry="9"/><ellipse class="g-line" cx="120" cy="168" rx="92" ry="9"/>
-      <rect class="pin" x="92" y="74" width="8" height="8"/><rect class="pin" x="124" y="80" width="8" height="8"/>
-      <rect class="pin" x="66" y="146" width="8" height="8"/><rect class="pin" x="156" y="100" width="8" height="8"/>
-      <rect class="pin" x="172" y="128" width="8" height="8"/><rect class="pin" x="108" y="136" width="8" height="8"/>
-      <circle class="ripple" cx="140" cy="96" r="6"/><rect class="pin-new" x="134" y="90" width="12" height="12"/>
-    </svg>
-    <figcaption>21 movements &middot; one standard of evidence</figcaption>
-  </figure>
-  <div class="sk-card">
-    <div class="sk-card-top"><span>claim card</span><span class="sk-stagename">report</span></div>
-    <div class="sk-part" data-at="0"><span class="sk-k">from a vetted outlet&rsquo;s feed</span>
-      <p>&ldquo;Students march for a third week in the capital; police report arrests.&rdquo;</p>
-      <div class="sk-chips"><span class="sk-chip">headline, not checked</span></div></div>
-    <div class="sk-part" data-at="1"><span class="sk-k">source register</span>
-      <div class="sk-chips"><span class="sk-chip ok">wire service &#10003;</span><span class="sk-chip ok">rights group &#10003;</span><span class="sk-chip no">wikipedia</span><span class="sk-chip no">aggregator</span><span class="sk-chip hot">social post &rarr; unverified</span></div></div>
-    <div class="sk-part" data-at="2"><span class="sk-k">arrests, sample country</span>
-      <div class="sk-fig"><div><span>120&ndash;180</span><span>rights group</span></div><div><span>64</span><span>interior ministry (their count)</span></div></div>
-      <div class="sk-chips"><span class="sk-chip hot">disputed</span><span class="sk-chip">never averaged</span></div>
-      <span class="sk-k">ledger #4c1e&hellip;9a &larr; prev #9d07&hellip;e2</span></div>
-    <div class="sk-part" data-at="3"><span class="sk-k">sample country &middot; student-led</span>
-      <div class="sk-chips"><span class="sk-chip ok">escalation L3</span><span class="sk-chip hot">arrests: disputed</span></div>
-      <p>The card and its pin update. How far a movement has gone and how sure we are of one figure stay separate.</p></div>
-  </div>
-</div>
-<div class="sk-steps" role="group" aria-label="Steps" style="--n:4">
-<button type="button" data-go="0" data-line="A vetted outlet reports a new figure. It arrives as a headline, not yet checked." aria-pressed="true">report</button>
-<button type="button" data-go="1" data-line="The outlet is checked against the source register. Wire services and rights groups pass; Wikipedia and aggregators are refused; social posts stay unverified." aria-pressed="false">check source</button>
-<button type="button" data-go="2" data-line="Two sources disagree, so both are shown and the figure is labelled disputed. The change is written to a hash-chained ledger, so it cannot be quietly edited later." aria-pressed="false">label</button>
-<button type="button" data-go="3" data-line="The movement card and its map pin update. Escalation level and confidence in each figure are separate systems." aria-pressed="false">publish</button>
-</div>
-<div class="sk-controls">
-  <p class="sk-status" role="status" aria-live="polite">A vetted outlet reports a new figure. It arrives as a headline, not yet checked.</p>
-  <button type="button" class="sk-play">&#9654; <span>play</span></button>
-</div>
-        <p class="sk-chain">news feed <b>&rarr;</b> source register <b>&rarr;</b> hash-chained ledger <b>&rarr;</b> map</p>
-      </div>
-    </div>
-  </article>
   <article class="proj" id="porter" data-sk="steps" data-step="0" data-ms="3400" aria-labelledby="porter-title">
-    <div class="proj-row"><span class="proj-kicker">02 / conversational AI &middot; contact centre</span><span class="proj-when">Feb 2024 &ndash; Sep 2025</span></div>
+    <div class="proj-row"><span class="proj-kicker">01 / conversational AI &middot; contact centre</span><span class="proj-when">Feb 2024 &ndash; Sep 2025</span></div>
     <h3 class="proj-title" id="porter-title">Porter Airlines: call flows on Amazon Connect</h3>
     <p class="proj-desc">As CCAI Lead I designed and built the airline&rsquo;s conversational IVR on Amazon Connect: the contact flows, the Amazon Lex bot behind them and the Lambda functions that decide where each call goes, for a platform with the capacity to serve <strong>our over 2M customers annually</strong>. It grew from 6 to 51 intents, in English and French, and I wrote the training that got agents and staff working in Amazon Connect and Amazon Q.</p>
     <p class="proj-proof">&#10047; fewer repeat calls &middot; higher CSAT &middot; more calls routed right the first time &middot; the airline&rsquo;s first AI governance and education program</p>
@@ -664,7 +608,7 @@ body.light{--glow:#f2b400}
     </div>
   </article>
   <article class="proj" id="pqc" data-sk="steps" data-step="0" data-ms="2600" aria-labelledby="pqc-title">
-    <div class="proj-row"><span class="proj-kicker">03 / executive education &middot; post-quantum</span><span class="proj-when">Protexxa &middot; 2026</span></div>
+    <div class="proj-row"><span class="proj-kicker">02 / executive education &middot; post-quantum</span><span class="proj-when">Protexxa &middot; 2026</span></div>
     <h3 class="proj-title" id="pqc-title">PQC Through Every Chair</h3>
     <p class="proj-desc">An executive learning program I authored and taught at Protexxa. It carries the post-quantum standards around the table so that <strong>every seat, from the CEO to the engineer</strong>, knows which part of the migration is theirs. Run as a 4-week intensive of 2-hour sessions built on facilitated exercises.</p>
     <p class="proj-proof">&#10047; NIST FIPS 203&ndash;206 &middot; EO 14412 &middot; six seats, one migration plan</p>
@@ -705,7 +649,7 @@ body.light{--glow:#f2b400}
     </div>
   </article>
   <article class="proj" id="tacos" data-sk="plain" data-step="0" data-ms="2600" aria-labelledby="tacos-title">
-    <div class="proj-row"><span class="proj-kicker">04 / community &middot; co-founder</span><span class="proj-when">Jan 2026 &ndash; present</span></div>
+    <div class="proj-row"><span class="proj-kicker">03 / community &middot; co-founder</span><span class="proj-when">Jan 2026 &ndash; present</span></div>
     <h3 class="proj-title" id="tacos-title">AI Tacos</h3>
     <p class="proj-desc">A Toronto AI demo community for founders, builders and skeptics, which I co-founded with two partners. Each session puts <strong>ten builders on stage</strong> to show what they have made, running live. I lead procurement (venues, taco vendors, pricing) and partnerships.</p>
     <p class="proj-proof">&#10047; 830 members across Toronto and San Francisco &middot; Argentina chapter launching &middot; partners include Intuit and Microsoft Canada</p>
@@ -714,7 +658,7 @@ body.light{--glow:#f2b400}
     
   </article>
   <article class="proj" id="leap" data-sk="leap" data-step="0" data-ms="2600" aria-labelledby="leap-title">
-    <div class="proj-row"><span class="proj-kicker">05 / computer vision + hardware</span><span class="proj-when">grade 5 &middot; 2010</span></div>
+    <div class="proj-row"><span class="proj-kicker">04 / computer vision + hardware</span><span class="proj-when">grade 5 &middot; 2010</span></div>
     <h3 class="proj-title" id="leap-title">HandWave: Gesture-Based Technology</h3>
     <p class="proj-desc">A hand-gesture light controller for my LEGO city. A <strong>Leap Motion</strong> sensor read my hand, a program on the computer turned each gesture into a command, and an <strong>Arduino</strong> switched and dimmed the lights on each floor of the Palace Cinema and the Grand Emporium.</p>
     <p class="proj-proof">&#10047; open palm = wake + choose &middot; 1&ndash;5 = pick a floor &middot; raise or lower a palm = dim &middot; fist = all off</p>
